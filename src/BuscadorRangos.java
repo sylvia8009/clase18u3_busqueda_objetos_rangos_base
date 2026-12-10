@@ -29,6 +29,8 @@ public class BuscadorRangos {
 
     // TODO 4: Implementar frontera derecha (ultima aparicion de objetivo en arreglo ordenado con repetidos).
     // Cuando datos[medio] == objetivo, guarda resultado = medio y sigue buscando a la derecha (inicio = medio + 1).
+    /** Documentacion TODO 4: Busqueda de frontera derecha en arreglo ordenado. */
+
     public int ultimaAparicion(int[] datos, int objetivo) {
         if (datos == null || datos.length == 0) {
             return -1;
