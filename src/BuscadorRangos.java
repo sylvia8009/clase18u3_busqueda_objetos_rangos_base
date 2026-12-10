@@ -2,6 +2,8 @@ public class BuscadorRangos {
 
     // TODO 3: Implementar frontera izquierda (primera aparicion de objetivo en arreglo ordenado con repetidos).
     // Cuando datos[medio] == objetivo, guarda resultado = medio y sigue buscando a la izquierda (fin = medio - 1).
+    /** Documentacion TODO 3: Busqueda de frontera izquierda en arreglo ordenado. */
+
     public int primeraAparicion(int[] datos, int objetivo) {
         if (datos == null || datos.length == 0) {
             return -1;
